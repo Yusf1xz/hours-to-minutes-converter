@@ -18,7 +18,8 @@ A console program that converts **hours and minutes** into **total minutes**.
 - Combining conditions with `&&` and `||`
 
 ## 📸 Screenshot
-
+![Screenshot 1](images/screenshot_1.png)
+![Screenshot 1](images/screenshot_2.png)
 
 ## ▶️ How to Run
 ```bash
